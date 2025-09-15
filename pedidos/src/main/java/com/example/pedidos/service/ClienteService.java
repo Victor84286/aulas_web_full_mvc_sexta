@@ -32,4 +32,8 @@ public class ClienteService {
         return pedidoRepo.countByClienteId(clienteId);
     }
 
+    public Cliente createNewCliente(Cliente cliente){
+        return clienteRepo.save(cliente);
+    }
+
 }
